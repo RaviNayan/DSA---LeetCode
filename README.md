@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1053-previous-permutation-with-one-swap](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1053-previous-permutation-with-one-swap) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0976-largest-perimeter-triangle) |
 | [1103-distribute-candies-to-people](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1103-distribute-candies-to-people) |
 | [1201-ugly-number-iii](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1201-ugly-number-iii) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1922-count-good-numbers](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1922-count-good-numbers) |
@@ -338,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0415-add-strings) |
 | [1103-distribute-candies-to-people](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1103-distribute-candies-to-people) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/RaviNayan/DSA---LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/RaviNayan/DSA---LeetCode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RaviNayan/DSA---LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
