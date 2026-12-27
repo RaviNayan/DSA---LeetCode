@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0070-climbing-stairs) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0119-pascals-triangle-ii) |
@@ -567,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/RaviNayan/DSA---LeetCode/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/RaviNayan/DSA---LeetCode/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
